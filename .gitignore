@@ -1,0 +1,13 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+*.html
+*.docx
+Illinois_State_Budget_Dataset.Rproj
+.RDataTmp
+Rplots.pdf
+PBI practice.pbix
+archived
+*_files
+all_data_code.pdf
